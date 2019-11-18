@@ -18,3 +18,9 @@ Configure JMS Client:  com.arm.cloudboy.services.SpringActiveMqBroker.client.con
 Produceer Example: com.arm.cloudboy.services.SpringActiveMqBroker.service.SenderThread
 
 Consumer Example: com.arm.cloudboy.services.SpringActiveMqBroker.service.TestJmsReceiver
+
+
+### Monitoring in QUE
+com.arm.cloudboy.services.SpringActiveMqBroker.controller.QueMonitoringController
+
+monitoring ref: https://activemq.apache.org/jmx
